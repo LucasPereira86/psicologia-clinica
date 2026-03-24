@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica Mente Serena — Psicologia clínica com atendimento humanizado. Terapia individual, de casal, infantil e avaliação psicológica. Agende sua consulta.">
+    <meta name="keywords" content="psicologia, terapia, saúde mental, clínica psicológica, psicólogo, terapia de casal, terapia infantil">
+    <title>Mente Serena | Clínica de Psicologia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#" class="navbar__logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">Mente <span class="accent">Serena</span></span>
+            </a>
+            <ul class="navbar__links" id="navLinks">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contato" class="btn btn--nav">Agendar Consulta</a></li>
+            </ul>
+            <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="hero.png" alt="Ambiente acolhedor da clínica" class="hero__img">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="container hero__content">
+            <div class="hero__badge" data-animate="fade-up">Bem-vindo(a) à Mente Serena</div>
+            <h1 class="hero__title" data-animate="fade-up" data-delay="100">
+                Cuidar da mente é <br><span class="accent-italic">um ato de coragem.</span>
+            </h1>
+            <p class="hero__subtitle" data-animate="fade-up" data-delay="200">
+                Oferecemos um espaço seguro e acolhedor para você reconectar-se consigo mesmo. 
+                Psicologia clínica com atendimento humanizado e personalizado.
+            </p>
+            <div class="hero__actions" data-animate="fade-up" data-delay="300">
+                <a href="#contato" class="btn btn--primary btn--lg">Agende sua Consulta</a>
+                <a href="#sobre" class="btn btn--outline btn--lg">Saiba Mais</a>
+            </div>
+            <div class="hero__stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat__number" data-count="2500">0</span>
+                    <span class="stat__label">Pacientes atendidos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="12">0</span>
+                    <span class="stat__label">Anos de experiência</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__number" data-count="98">0</span>
+                    <span class="stat__label">% de satisfação</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <a href="#sobre" aria-label="Rolar para baixo">
+                <div class="scroll-indicator">
+                    <span></span>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Quem Somos</span>
+                <h2 class="section-title">Um espaço pensado para o seu <span class="accent">bem-estar</span></h2>
+                <p class="section-desc">Com mais de uma década de dedicação à saúde mental, a Clínica Mente Serena nasceu do desejo de transformar vidas através da escuta qualificada e do cuidado genuíno.</p>
+            </div>
+            <div class="sobre__grid">
+                <div class="sobre__card glass" data-animate="fade-up" data-delay="100">
+                    <div class="sobre__card-icon">🌿</div>
+                    <h3>Acolhimento</h3>
+                    <p>Um ambiente seguro onde você pode ser autêntico, sem julgamentos. Cada sessão é um passo em direção ao autoconhecimento.</p>
+                </div>
+                <div class="sobre__card glass" data-animate="fade-up" data-delay="200">
+                    <div class="sobre__card-icon">🎯</div>
+                    <h3>Abordagem Personalizada</h3>
+                    <p>Utilizamos técnicas baseadas em evidências científicas, adaptadas às necessidades únicas de cada paciente.</p>
+                </div>
+                <div class="sobre__card glass" data-animate="fade-up" data-delay="300">
+                    <div class="sobre__card-icon">🤝</div>
+                    <h3>Ética e Sigilo</h3>
+                    <p>Total confidencialidade e compromisso com os princípios éticos da psicologia. Sua história é protegida por nós.</p>
+                </div>
+                <div class="sobre__card glass" data-animate="fade-up" data-delay="400">
+                    <div class="sobre__card-icon">💡</div>
+                    <h3>Atualização Constante</h3>
+                    <p>Nossa equipe busca formação contínua para oferecer o que há de mais moderno e eficaz em psicoterapia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Nossos Serviços</span>
+                <h2 class="section-title">Como podemos <span class="accent">ajudar você</span></h2>
+                <p class="section-desc">Oferecemos uma gama completa de serviços psicológicos para todas as fases da vida.</p>
+            </div>
+            <div class="servicos__grid">
+                <div class="servico-card" data-animate="fade-up" data-delay="100">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">🧘‍♀️</div>
+                    </div>
+                    <h3 class="servico-card__title">Terapia Individual</h3>
+                    <p class="servico-card__desc">Sessões personalizadas para trabalhar ansiedade, depressão, traumas, autoestima e desenvolvimento pessoal.</p>
+                    <ul class="servico-card__tags">
+                        <li>Ansiedade</li>
+                        <li>Depressão</li>
+                        <li>Autoestima</li>
+                    </ul>
+                </div>
+                <div class="servico-card" data-animate="fade-up" data-delay="200">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">💑</div>
+                    </div>
+                    <h3 class="servico-card__title">Terapia de Casal</h3>
+                    <p class="servico-card__desc">Fortaleça sua relação com comunicação assertiva, resolução de conflitos e reconexão emocional.</p>
+                    <ul class="servico-card__tags">
+                        <li>Comunicação</li>
+                        <li>Conflitos</li>
+                        <li>Vínculo</li>
+                    </ul>
+                </div>
+                <div class="servico-card" data-animate="fade-up" data-delay="300">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">👧</div>
+                    </div>
+                    <h3 class="servico-card__title">Terapia Infantil</h3>
+                    <p class="servico-card__desc">Acompanhamento especializado para crianças com dificuldades emocionais, comportamentais e de aprendizagem.</p>
+                    <ul class="servico-card__tags">
+                        <li>Desenvolvimento</li>
+                        <li>Comportamento</li>
+                        <li>Aprendizagem</li>
+                    </ul>
+                </div>
+                <div class="servico-card" data-animate="fade-up" data-delay="400">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">👨‍👩‍👧‍👦</div>
+                    </div>
+                    <h3 class="servico-card__title">Terapia Familiar</h3>
+                    <p class="servico-card__desc">Mediação de conflitos familiares, melhoria da dinâmica relacional e fortalecimento dos vínculos afetivos.</p>
+                    <ul class="servico-card__tags">
+                        <li>Dinâmica familiar</li>
+                        <li>Mediação</li>
+                        <li>Harmonia</li>
+                    </ul>
+                </div>
+                <div class="servico-card" data-animate="fade-up" data-delay="500">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">📋</div>
+                    </div>
+                    <h3 class="servico-card__title">Avaliação Psicológica</h3>
+                    <p class="servico-card__desc">Avaliações neuropsicológicas e psicodiagnósticos completos com laudos detalhados e orientação profissional.</p>
+                    <ul class="servico-card__tags">
+                        <li>Laudos</li>
+                        <li>Neuropsicológica</li>
+                        <li>Diagnóstico</li>
+                    </ul>
+                </div>
+                <div class="servico-card" data-animate="fade-up" data-delay="600">
+                    <div class="servico-card__icon-wrap">
+                        <div class="servico-card__icon">💻</div>
+                    </div>
+                    <h3 class="servico-card__title">Terapia Online</h3>
+                    <p class="servico-card__desc">Atendimento remoto com a mesma qualidade e acolhimento. Sessões por vídeo em plataforma segura e privada.</p>
+                    <ul class="servico-card__tags">
+                        <li>Videoconferência</li>
+                        <li>Flexibilidade</li>
+                        <li>Privacidade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="como-funciona" id="como-funciona">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Passo a Passo</span>
+                <h2 class="section-title">Como funciona o seu <span class="accent">atendimento</span></h2>
+            </div>
+            <div class="steps">
+                <div class="step" data-animate="fade-up" data-delay="100">
+                    <div class="step__number">01</div>
+                    <div class="step__content">
+                        <h3>Agende sua Consulta</h3>
+                        <p>Entre em contato por WhatsApp, telefone ou pelo formulário. Faremos uma triagem inicial para entender suas necessidades.</p>
+                    </div>
+                </div>
+                <div class="step" data-animate="fade-up" data-delay="200">
+                    <div class="step__number">02</div>
+                    <div class="step__content">
+                        <h3>Primeira Sessão</h3>
+                        <p>Na primeira consulta, conheceremos sua história e juntos definiremos objetivos terapêuticos alinhados às suas expectativas.</p>
+                    </div>
+                </div>
+                <div class="step" data-animate="fade-up" data-delay="300">
+                    <div class="step__number">03</div>
+                    <div class="step__content">
+                        <h3>Processo Terapêutico</h3>
+                        <p>Com sessões regulares, trabalharemos juntos para promover mudanças significativas e duradouras na sua vida.</p>
+                    </div>
+                </div>
+                <div class="step" data-animate="fade-up" data-delay="400">
+                    <div class="step__number">04</div>
+                    <div class="step__content">
+                        <h3>Acompanhamento</h3>
+                        <p>Avaliamos continuamente o progresso e ajustamos a abordagem conforme necessário para melhores resultados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EQUIPE ============ -->
+    <section class="equipe" id="equipe">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Nossa Equipe</span>
+                <h2 class="section-title">Profissionais <span class="accent">qualificados</span></h2>
+                <p class="section-desc">Conheça nossa equipe de psicólogos especializados e comprometidos com o seu bem-estar.</p>
+            </div>
+            <div class="equipe__grid">
+                <div class="profissional-card" data-animate="fade-up" data-delay="100">
+                    <div class="profissional-card__avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #8B5CF6, #A78BFA);">DS</div>
+                    </div>
+                    <h3 class="profissional-card__name">Dra. Sofia Mendes</h3>
+                    <span class="profissional-card__crp">CRP 06/12345</span>
+                    <p class="profissional-card__spec">TCC • Ansiedade • Depressão</p>
+                    <p class="profissional-card__desc">Especialista em Terapia Cognitivo-Comportamental com foco em transtornos de ansiedade e do humor.</p>
+                </div>
+                <div class="profissional-card" data-animate="fade-up" data-delay="200">
+                    <div class="profissional-card__avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #06B6D4, #67E8F9);">RC</div>
+                    </div>
+                    <h3 class="profissional-card__name">Dr. Rafael Costa</h3>
+                    <span class="profissional-card__crp">CRP 06/67890</span>
+                    <p class="profissional-card__spec">Psicanálise • Terapia de Casal</p>
+                    <p class="profissional-card__desc">Psicanalista com experiência em questões relacionais, conflitos conjugais e desenvolvimento pessoal.</p>
+                </div>
+                <div class="profissional-card" data-animate="fade-up" data-delay="300">
+                    <div class="profissional-card__avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #F59E0B, #FBBF24);">AL</div>
+                    </div>
+                    <h3 class="profissional-card__name">Dra. Amanda Lima</h3>
+                    <span class="profissional-card__crp">CRP 06/11223</span>
+                    <p class="profissional-card__spec">Psicologia Infantil • Ludoterapia</p>
+                    <p class="profissional-card__desc">Especialista em psicologia do desenvolvimento infantil e jogos terapêuticos para crianças.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Depoimentos</span>
+                <h2 class="section-title">O que nossos pacientes <span class="accent">dizem</span></h2>
+            </div>
+            <div class="depoimentos__carousel" id="carouselDepoimentos">
+                <div class="depoimento-card active" data-animate="fade-up">
+                    <div class="depoimento-card__stars">★★★★★</div>
+                    <blockquote class="depoimento-card__text">
+                        "A terapia na Mente Serena transformou minha relação comigo mesma. Encontrei um espaço verdadeiramente seguro e acolhedor. Recomendo de olhos fechados!"
+                    </blockquote>
+                    <div class="depoimento-card__author">
+                        <div class="depoimento-card__avatar" style="background: linear-gradient(135deg, #EC4899, #F472B6);">MC</div>
+                        <div>
+                            <strong>Maria C.</strong>
+                            <span>Paciente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-card__stars">★★★★★</div>
+                    <blockquote class="depoimento-card__text">
+                        "Depois de anos adiando, finalmente busquei ajuda. O Dr. Rafael me ajudou a entender padrões que eu nem sabia que existiam. Minha vida mudou completamente."
+                    </blockquote>
+                    <div class="depoimento-card__author">
+                        <div class="depoimento-card__avatar" style="background: linear-gradient(135deg, #3B82F6, #60A5FA);">JA</div>
+                        <div>
+                            <strong>João A.</strong>
+                            <span>Paciente há 1 ano</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-card__stars">★★★★★</div>
+                    <blockquote class="depoimento-card__text">
+                        "A Dra. Amanda é incrível com crianças. Meu filho evoluiu muito desde que começou a ludoterapia. É visível a diferença no comportamento e na confiança dele."
+                    </blockquote>
+                    <div class="depoimento-card__author">
+                        <div class="depoimento-card__avatar" style="background: linear-gradient(135deg, #10B981, #34D399);">PS</div>
+                        <div>
+                            <strong>Patrícia S.</strong>
+                            <span>Mãe de paciente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="carouselPrev" aria-label="Anterior">←</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-btn" id="carouselNext" aria-label="Próximo">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Dúvidas Frequentes</span>
+                <h2 class="section-title">Perguntas <span class="accent">frequentes</span></h2>
+            </div>
+            <div class="faq__list">
+                <div class="faq-item" data-animate="fade-up" data-delay="100">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Como sei que preciso de terapia?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Se você sente que suas emoções estão afetando sua qualidade de vida, relacionamentos ou trabalho, a terapia pode ajudar. Sinais como ansiedade constante, tristeza prolongada, dificuldade de concentração ou conflitos recorrentes são indicadores de que buscar apoio profissional é uma boa escolha.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up" data-delay="200">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Quanto tempo dura o tratamento?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>A duração varia conforme a demanda de cada paciente. Algumas questões pontuais podem ser trabalhadas em terapia breve (12 a 20 sessões). Outros processos, mais profundos, podem se estender por meses. Sempre avaliamos juntos o progresso e os objetivos.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up" data-delay="300">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Vocês atendem por convênio?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Atendemos particular e emitimos recibo para reembolso. Muitos convênios oferecem reembolso parcial para sessões de psicologia. Consulte seu plano ou entre em contato conosco para mais informações.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up" data-delay="400">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Como funciona a terapia online?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>A terapia online é realizada por videoconferência em plataforma segura e criptografada. Basta ter um computador ou celular com câmera e boa conexão de internet. As sessões têm a mesma duração e qualidade do atendimento presencial.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up" data-delay="500">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Tudo que eu falar na sessão é sigiloso?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Sim, absolutamente. O sigilo é um dos pilares fundamentais da psicologia e é garantido pelo Código de Ética Profissional. Tudo o que for compartilhado nas sessões é estritamente confidencial.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box glass" data-animate="fade-up">
+                <h2>Pronto para dar o primeiro passo?</h2>
+                <p>O cuidado com a saúde mental é um investimento em você. Agende sua primeira consulta e conheça nosso espaço.</p>
+                <a href="#contato" class="btn btn--primary btn--lg">Quero Agendar Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Contato</span>
+                <h2 class="section-title">Entre em <span class="accent">contato</span></h2>
+                <p class="section-desc">Estamos prontos para receber você. Preencha o formulário ou use nossos canais de contato abaixo.</p>
+            </div>
+            <div class="contato__grid">
+                <form class="contato__form glass" id="contactForm" data-animate="fade-up" data-delay="100">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone / WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="servico">Serviço de Interesse</label>
+                        <select id="servico" name="servico">
+                            <option value="">Selecione um serviço</option>
+                            <option value="individual">Terapia Individual</option>
+                            <option value="casal">Terapia de Casal</option>
+                            <option value="infantil">Terapia Infantil</option>
+                            <option value="familiar">Terapia Familiar</option>
+                            <option value="avaliacao">Avaliação Psicológica</option>
+                            <option value="online">Terapia Online</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos um pouco sobre o que você precisa..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                        <span>Enviar Mensagem</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </form>
+                <div class="contato__info" data-animate="fade-up" data-delay="200">
+                    <div class="info-card glass">
+                        <div class="info-card__icon">📍</div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua das Flores, 123 – Sala 501<br>Centro – São Paulo, SP</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass">
+                        <div class="info-card__icon">📞</div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-0000</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass">
+                        <div class="info-card__icon">✉️</div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@menteserena.com.br</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass">
+                        <div class="info-card__icon">🕐</div>
+                        <div>
+                            <h4>Horário</h4>
+                            <p>Seg a Sex: 8h às 20h<br>Sáb: 8h às 14h</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5511999990000?text=Olá! Gostaria de agendar uma consulta na Mente Serena." class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                        <span>💬</span> Falar pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="navbar__logo">
+                        <span class="logo-icon">🧠</span>
+                        <span class="logo-text">Mente <span class="accent">Serena</span></span>
+                    </a>
+                    <p>Cuidando da sua saúde mental com dedicação, ética e respeito desde 2014.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#equipe">Equipe</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Terapia Individual</a></li>
+                        <li><a href="#servicos">Terapia de Casal</a></li>
+                        <li><a href="#servicos">Terapia Infantil</a></li>
+                        <li><a href="#servicos">Terapia Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram" class="social-link">📸</a>
+                        <a href="#" aria-label="Facebook" class="social-link">📘</a>
+                        <a href="#" aria-label="LinkedIn" class="social-link">💼</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Mente Serena – Clínica de Psicologia. Todos os direitos reservados.</p>
+                <p>CRP 06/12345 | CNPJ 00.000.000/0001-00</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5511999990000?text=Olá! Gostaria de agendar uma consulta." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        💬
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast__icon">✅</span>
+        <span class="toast__text">Mensagem enviada com sucesso!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
